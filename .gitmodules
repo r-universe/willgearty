@@ -11,6 +11,9 @@
 [submodule "palaeoverse"]
 	path = palaeoverse
 	url = https://github.com/palaeoverse/palaeoverse
+[submodule "paleobioDB"]
+	path = paleobioDB
+	url = https://github.com/willgearty/paleobioDB
 [submodule "pcmtools"]
 	path = pcmtools
 	url = https://github.com/willgearty/pcmtools
