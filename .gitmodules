@@ -20,12 +20,6 @@
 [submodule "rmacrostrat"]
 	path = rmacrostrat
 	url = https://github.com/palaeoverse/rmacrostrat
-[submodule "rphylopic"]
-	path = rphylopic
-	url = https://github.com/palaeoverse/rphylopic
-[submodule "rredlist"]
-	path = rredlist
-	url = https://github.com/ropensci/rredlist
 [submodule "shinymeta"]
 	path = shinymeta
 	url = https://github.com/willgearty/shinymeta
